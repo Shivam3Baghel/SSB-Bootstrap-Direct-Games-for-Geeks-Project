@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(155, 98, 209);
+    font-family:"Nunito",sans-serif;
+}
+#mainNavbar .navbar-brand{
+    color:yellow;
+}
+#mainNavbar{
+    font-weight: 200;
+    font-size: large;
+}
+#mainNavbar .navbar-brand:hover{
+    color:aqua;
+}
